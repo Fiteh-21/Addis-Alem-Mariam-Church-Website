@@ -1,0 +1,84 @@
+.museum-section {
+  padding: 120px 5%;
+  background: #fdfbf7;
+}
+
+.museum-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: center;
+}
+
+.museum-content .description {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  margin-bottom: 40px;
+}
+
+.museum-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.museum-features li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-weight: 500;
+  color: var(--primary-color);
+}
+
+.museum-features li span {
+  font-size: 1.5rem;
+}
+
+.museum-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.museum-card {
+  display: flex;
+  gap: 20px;
+  padding: 15px;
+  border-radius: 20px;
+  transition: var(--transition);
+}
+
+.museum-card:hover {
+  transform: translateX(10px);
+}
+
+.museum-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card-info h3 {
+  font-size: 1.2rem;
+  color: var(--primary-color);
+  margin-bottom: 5px;
+}
+
+.card-info p {
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+@media (max-width: 968px) {
+  .museum-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+}

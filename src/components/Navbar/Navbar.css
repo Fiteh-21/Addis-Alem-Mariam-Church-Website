@@ -1,0 +1,58 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 30px 5%;
+  z-index: 1000;
+  transition: var(--transition);
+  color: var(--white);
+}
+
+.navbar.scrolled {
+  padding: 15px 5%;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  color: var(--text-color);
+  box-shadow: var(--shadow);
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.navbar-logo .church-font {
+  color: var(--secondary-color);
+}
+
+.nav-menu {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-menu a {
+  font-weight: 500;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.nav-menu a:hover {
+  color: var(--secondary-color);
+}
+
+@media (max-width: 968px) {
+  .nav-menu {
+    display: none;
+  }
+}

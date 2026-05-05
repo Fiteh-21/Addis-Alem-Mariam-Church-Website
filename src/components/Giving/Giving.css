@@ -1,0 +1,65 @@
+.giving-section {
+  background: linear-gradient(rgba(27, 77, 62, 0.9), rgba(27, 77, 62, 0.9)), url('/images/photo_11_2025-06-27_05-08-02.jpg') center/cover;
+  padding: 120px 5%;
+  max-width: 100%;
+}
+
+.giving-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 80px 40px;
+  text-align: center;
+  color: var(--white);
+  border: none;
+}
+
+.giving-content h2 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  color: var(--secondary-color);
+}
+
+.giving-content p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 50px;
+  opacity: 0.9;
+}
+
+.giving-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.option {
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  transition: var(--transition);
+}
+
+.option:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--secondary-color);
+}
+
+.option h3 {
+  color: var(--secondary-color);
+  margin-bottom: 10px;
+}
+
+.option p {
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .giving-options {
+    grid-template-columns: 1fr;
+  }
+  .giving-content h2 {
+    font-size: 2.5rem;
+  }
+}
